@@ -1,0 +1,3 @@
+-- Run after creating test users in Supabase Auth.
+-- The trigger creates profiles automatically. Use the app to create teams and content
+-- so row-level security is exercised rather than bypassed by seed data.

@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function AuthLayout({children}:{children:React.ReactNode}) { return <main style={{minHeight:"100vh",display:"grid",placeItems:"center",padding:20,background:"radial-gradient(circle at 20% 10%,#ffe3dc,transparent 34%),var(--paper)"}}><div style={{width:"min(460px,100%)"}}><Link href="/" style={{display:"block",textAlign:"center",fontSize:22,fontWeight:900,marginBottom:24}}>XC <span style={{color:"var(--track)"}}>SOCIAL</span></Link>{children}</div></main> }
